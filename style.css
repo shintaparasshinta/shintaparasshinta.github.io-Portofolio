@@ -92,6 +92,7 @@
 }
 
 .hero-btn:hover {
+  color: white;
   background: var(--coffee2);
   transform: translateY(-3px);
 }
