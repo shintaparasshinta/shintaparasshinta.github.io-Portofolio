@@ -1,0 +1,328 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shinta Portofolio</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top custom-nav">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#home">Shinta</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navMenu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="#hero">Home</a></li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#projects">Projects</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#certificates">Certificates</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section section-card">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-md-5 text-center">
+            <img src="img/shinta.jpg" alt="Foto Shinta" class="hero-img" />
+          </div>
+
+          <div class="col-md-7">
+            <h1 class="hero-title">
+              Hi! I'm <span class="highlight">Andi Juliani Parasshinta</span>
+            </h1>
+            <p class="hero-about">
+              Saya merupakan pelajar Rekayasa Perangkat Lunak yang berkomitmen
+              untuk mengembangkan solusi web yang efisien, user-friendly, dan
+              profesional. Keahlian saya meliputi HTML, CSS, JavaScript,
+              Bootstrap, serta dasar-dasar pengembangan front-end.
+            </p>
+            <button class="btn hero-btn mt-3" id="toAbout">
+              More About Me
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+      <div class="container">
+        <div class="row g-4 align-items-start">
+          <div class="col-md-6">
+            <div class="about-box p-4 rounded-4">
+              <h3 class="fw-bold mb-3" style="color: var(--coffee1)">
+                About Me
+              </h3>
+              <p class="about-text">
+                Saya Andi Juliani Parasshinta, seorang pelajar jurusan Rekayasa
+                Perangkat Lunak yang berfokus pada pengembangan website. Saya
+                menyukai proses merancang dan membangun tampilan web yang
+                modern, terstruktur, dan mudah digunakan. Saat ini saya
+                memperdalam kemampuan pada HTML, CSS, JavaScript, dan Bootstrap
+                sebagai fondasi untuk meningkatkan keterampilan front-end.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="skills-box p-4 rounded-4">
+              <h3 class="fw-bold mb-3" style="color: var(--coffee1)">
+                Keahlian
+              </h3>
+              <div class="skill-item p-3 mb-3 rounded">HTML / CSS</div>
+              <div class="skill-item p-3 mb-3 rounded">JavaScript</div>
+              <div class="skill-item p-3 mb-3 rounded">Bootstrap</div>
+              <div class="skill-item p-3 mb-3 rounded">UI Web Design</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section-card">
+      <div class="container">
+        <div class="text-center mb-4">
+          <h2
+            class="section-title mb-2 fw-bold"
+            style="color: var(--coffee1)"
+          >
+            Projects
+          </h2>
+
+          <p class="section-subtitle text-muted">
+            Beberapa proyek yang telah saya kerjakan sebagai bagian dari
+            pengembangan keterampilan di bidang Rekayasa Perangkat Lunak.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="project-card">
+              <img
+                src="img/hopego.png"
+                class="project-img"
+                alt="HopeGo Project"
+              />
+              <div class="p-3">
+                <h5 class="fw-bold" style="color: var(--coffee1)">
+                  HopeGo — Jasa Pengiriman
+                </h5>
+                <p class="project-desc">
+                  Website jasa pengiriman barang yang simple dan responsif.
+                </p>
+                <a href="https://shintaparasshinta.github.io/shintaparasshinta.github.io-HopeGo/
+" class="btn btn-project">View Project</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="project-card">
+              <img
+                src="img/hopecrumbs.png"
+                class="project-img"
+                alt="HopeCrumbs Project"
+              />
+              <div class="p-3">
+                <h5 class="fw-bold" style="color: var(--coffee1)">
+                  HopeCrumbs — Toko Roti
+                </h5>
+                <p class="project-desc">
+                  Website toko roti dengan desain bersih dan manis.
+                </p>
+                <a href="https://shintaparasshinta.github.io/" class="btn btn-project">View Project</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="project-card">
+              <img
+                src="img/hopereads.png"
+                class="project-img"
+                alt="HopeReads Project"
+              />
+              <div class="p-3">
+                <h5 class="fw-bold" style="color: var(--coffee1)">
+                  HopeReads — Toko Buku
+                </h5>
+                <p class="project-desc">
+                  Website toko buku dengan desain nyaman dibaca.
+                </p>
+                <a href="https://shintaparasshinta.github.io/shintaparasshinta.github.io-HopeReads/" class="btn btn-project">View Project</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certificates -->
+    <section id="certificates" class="section-card mt-5">
+      <div class="container">
+        <div class="text-center mb-4">
+          <h2
+            class="section-title mb-2 fw-bold"
+            style="color: var(--coffee1)"
+          >
+            Certificates
+          </h2>
+
+          <p class="section-subtitle text-muted">
+            Kumpulan sertifikat yang menunjukkan keterampilan dan pelatihan yang
+            telah saya selesaikan di bidang teknologi dan pengembangan web.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="certificate-card">
+              <img src="img/cert1.jpg" alt="Juara 1" class="certificate-img" />
+              <h5 class="certificate-title mt-3">Juara 1 – Kelas Hummatech</h5>
+              <button class="btn-cert-view" data-img="img/cert1.jpg">
+                View
+              </button>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="certificate-card">
+              <img
+                src="img/cert2.jpg"
+                alt="Semester 1"
+                class="certificate-img"
+              />
+              <h5 class="certificate-title mt-3">
+                Kelas Hummatech – Semester 1
+              </h5>
+              <button class="btn-cert-view" data-img="img/cert2.jpg">
+                View
+              </button>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="certificate-card">
+              <img
+                src="img/cert3.jpg"
+                alt="Semester 2"
+                class="certificate-img"
+              />
+              <h5 class="certificate-title mt-3">
+                Kelas Hummatech – Semester 2
+              </h5>
+              <button class="btn-cert-view" data-img="img/cert3.jpg">
+                View
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Popup -->
+    <div id="certPopup" class="cert-popup">
+      <span class="close-popup">&times;</span>
+      <img id="popupImg" class="cert-popup-img" />
+    </div>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section text-center">
+      <div class="container">
+        <h2 class="fw-bold mb-4" style="color: var(--coffee1)">Contact Me</h2>
+        <p class="contact-desc mb-4">Hubungi saya lewat sosial media berikut</p>
+
+        <div class="contact-links d-flex justify-content-center gap-4">
+          <a
+            href="https://www.instagram.com/shinsyinshod"
+            target="_blank"
+            class="contact-icon ig"
+            ><i class="bi bi-instagram"></i
+          ></a>
+          <a
+            href="https://github.com/shintaparasshinta"
+            target="_blank"
+            class="contact-icon gh"
+            ><i class="bi bi-github"></i
+          ></a>
+          <a href="https://wa.me/6283824851913" target="_blank" class="contact-icon wa"
+            ><i class="bi bi-whatsapp"></i
+          ></a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="mt-5 py-4">
+    <div class="container">
+        <div class="row align-items-center">
+
+            <!-- Brand / Nama -->
+            <div class="col-md-4 text-center text-md-start mb-3 mb-md-0">
+                <h5 class="fw-bold mb-1">Shinta.</h5>
+                <small>Web Developer & UI Designer</small>
+            </div>
+
+            <!-- Navigation -->
+            <div class="col-md-4 text-center mb-3 mb-md-0">
+                <a href="#hero" class="text-light mx-2 footer-link">Home</a>
+                <a href="#about" class="text-light mx-2 footer-link">About</a>
+                <a href="#projects" class="text-light mx-2 footer-link">Projects</a>
+                <a href="#certificates" class="text-light mx-2 footer-link">Certificates</a>
+                <a href="#contact" class="text-light mx-2 footer-link">Contact</a>
+            </div>
+
+            <!-- Social Icons -->
+            <div class="col-md-4 text-center text-md-end">
+                <a href="https://www.instagram.com/shinsyinshod?igsh=NXlsMTVpcnYwYWU=" class="text-light mx-2 fs-5"><i class="bi bi-instagram"></i></a>
+                <a href="https://github.com/shintaparasshinta" class="text-light mx-2 fs-5"><i class="bi bi-github"></i></a>
+                <a href="https://wa.me/6283824851913" class="text-light mx-2 fs-5"><i class="bi bi-whatsapp"></i></a>
+            </div>
+
+        </div>
+
+        <hr class="mt-4">
+
+        <p class="text-center small mb-0">
+            © 2025 Shinta Portfolio — All Rights Reserved.
+        </p>
+    </div>
+</footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
